@@ -2,10 +2,9 @@ import { NavLink } from "react-router-dom";
 import {
   ShieldCheck,
   Lock,
-  Mail,
   ChevronRight,
 } from "lucide-react";
-
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 
 const Footer = () => {
@@ -199,33 +198,6 @@ const Footer = () => {
 
             </div>
 
-            <div className="mt-8 flex gap-4">
-
-              {/* <a
-                href="#"
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#431194]/40 bg-[#431194]/20 transition hover:scale-105 hover:bg-[#431194]/35"
-              >
-
-                <Github
-                  size={20}
-                  className="text-[#fffade]"
-                />
-
-              </a> */}
-{/* 
-              <a
-                href="#"
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#431194]/40 bg-[#431194]/20 transition hover:scale-105 hover:bg-[#431194]/35"
-              >
-
-                <Mail
-                  size={20}
-                  className="text-[#fffade]"
-                />
-
-              </a> */}
-
-            </div>
 
           </div>
 
@@ -242,12 +214,33 @@ const Footer = () => {
               © {year} PixelCipher. All rights reserved.
 
             </p>
+              <p className="text-sm text-[#baa1d5] ">
+                Built with ❤️ by{" "}
+                <span className="font-semibold text-[#fffade]">
+                  Kruparthsinh Kher
+                </span>
+              </p>
+            <div className="flex items-center gap-4">
+              <div className="flex items-center gap-4">
+                <a
+                  href="https://github.com/Kruparth08"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#baa1d5] transition hover:text-[#fffade]"
+                >
+                  <FaGithub size={24} />
+                </a>
 
-            <p className="text-sm text-[#baa1d5]">
-
-              Built with ❤️ using React & Tailwind CSS
-
-            </p>
+                <a
+                  href="https://www.linkedin.com/in/kruparthsinh-kher-1a2a26343/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#baa1d5] transition hover:text-[#fffade]"
+                >
+                  <FaLinkedin size={24} />
+                </a>
+              </div>  
+            </div>
 
           </div>
 

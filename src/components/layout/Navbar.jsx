@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 const navLinks = [
   { name: "Home", path: "/" },
@@ -58,6 +59,26 @@ const Navbar = () => {
             </NavLink>
           ))}
         </nav>
+        
+        <div className="flex items-center gap-4">
+            <div className="flex items-center gap-4">
+                <a href="https://github.com/Kruparth08" target="_blank"
+                 rel="noopener noreferrer"
+                 className="text-[#baa1d5] transition hover:text-[#fffade]" 
+                >
+               <FaGithub size={24} />
+               </a>
+          
+                <a
+                 href="https://www.linkedin.com/in/kruparthsinh-kher-1a2a26343/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                 className="text-[#baa1d5] transition hover:text-[#fffade]"
+               >
+                <FaLinkedin size={24} />
+               </a>
+             </div>  
+          </div>
 
         {/* Mobile Menu Button */}
         <button
@@ -94,6 +115,26 @@ const Navbar = () => {
               {item.name}
             </NavLink>
           ))}
+
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-4">
+                <a href="https://github.com/Kruparth08" target="_blank"
+                 rel="noopener noreferrer"
+                 className="text-[#baa1d5] transition hover:text-[#fffade]" 
+                >
+               <FaGithub size={24} />
+               </a>
+          
+                <a
+                 href="https://www.linkedin.com/in/kruparthsinh-kher-1a2a26343/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                 className="text-[#baa1d5] transition hover:text-[#fffade]"
+               >
+                <FaLinkedin size={24} />
+               </a>
+             </div>  
+          </div>
 
         </div>
       </div>
